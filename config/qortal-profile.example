@@ -1,7 +1,0 @@
-# Example only. Copy to the user's private configuration directory at first run.
-# Users must enter their own Qortal name and wallet details.
-QORTAL_NAME=
-QORTAL_WALLET_ADDRESS=
-
-# Never store a password, seed phrase or private key in this file.
-# Never write secrets to system logs.
